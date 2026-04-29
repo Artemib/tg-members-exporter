@@ -7,8 +7,6 @@ dist/
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
-.Python
 
 # Telegram sessions (содержат токены авторизации)
 *.session
@@ -16,6 +14,10 @@ __pycache__/
 
 # Настройки с API ключами
 .tg_pdf_settings.json
+
+# Скомпилированное приложение (распространяется через Releases)
+*.app
+*.zip
 
 # macOS
 .DS_Store
