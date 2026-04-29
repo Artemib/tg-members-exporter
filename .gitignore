@@ -1,0 +1,21 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Telegram sessions (содержат токены авторизации)
+*.session
+*.session-journal
+
+# Настройки с API ключами
+.tg_pdf_settings.json
+
+# macOS
+.DS_Store
